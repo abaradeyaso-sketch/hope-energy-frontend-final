@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --------------------------
+   GLOBAL RESPONSIVE FIXES
+--------------------------- */
+
+/* Use universal box-sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent horizontal scroll + full width */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+  touch-action: manipulation; /* improves mobile tap responsiveness */
+  -webkit-tap-highlight-color: transparent; /* removes blue tap highlight on mobile */
+}
+
+/* Media elements scale properly */
+img,
+picture,
+video,
+svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Optional: strengthen Tailwind container behavior */
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
